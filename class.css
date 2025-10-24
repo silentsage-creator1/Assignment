@@ -1,0 +1,69 @@
+p{ 
+   font-size: 40px; 
+   color: rgb(2, 105, 239);
+   font-family: 'Times New Roman', Times, serif;   
+}
+form{
+    margin-left: 20px;
+}
+
+.text{
+  height: 36px;
+  border-radius: 6px;
+  width: 260px;
+   border-color: lightskyblue;
+}
+.last{
+   height: 36px; 
+   border-radius: 6px;
+     width: 260px;
+      border-color: lightskyblue;
+}
+.phone{
+     height: 36px; 
+   border-radius: 6px;
+   width: 520px;
+    border-color: lightskyblue;
+}
+.name{
+       height: 36px; 
+   border-radius: 6px;
+     width: 260px;
+      border-color: lightskyblue;
+}
+.dob{
+     height: 36px; 
+   border-radius: 6px;
+   width: 520px;
+   border-color: lightskyblue;
+}
+.start{
+    height: 36px; 
+   border-radius: 6px;
+   width: 520px;
+    border-color: lightskyblue;
+}
+.label-group{
+    display: flex;
+}
+.submit{
+    background-color: rgb(9, 129, 250);
+    height: 42px;
+    border-radius: 5px;
+     width: 700px;
+   
+}
+.btn{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding-top: 50px;
+}
+.left-group{
+    margin-left: 500px;
+}
+.form{
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
